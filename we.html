@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fazi Sport HUB</title>
+<link rel="stylesheet" href="chelsea .html">
+
+<style>
+    *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f5f5f5;
+}
+.por>img{width: 100px;
+    height: 100px;
+    display: flex;
+    border-radius: 30px;
+}
+.nav-items{
+    margin-left: 250px;
+}
+header {
+    background: black;
+    color: white;
+    text-align: center;
+    display: flex;
+    position: relative;
+    z-index: 9999;
+}
+.pot>h1{
+    margin: 30px 10px ;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+select, button {
+    margin-top: 10px;
+    padding: 8px;
+    width: 90%;
+}
+.dot>button {
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button>h2:hover {
+    background: rgb(7, 7, 36);
+}
+button {
+    background: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+button>img{
+    width: 100px;
+    height: 100px;
+    display: flex;
+}
+
+button:hover {
+    background: rgb(1, 41, 1);
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+
+    /* SLIDER - SITS RIGHT UNDER HEADER */
+    .slider {
+      width: 100%;
+      overflow: hidden;
+      background: #222;
+      padding: 15px 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    .slide-track {
+      display: flex;
+      width: calc(200px * 10);
+      will-change: transform;
+      animation: scroll 18s linear infinite;
+      position:relative;
+      z-index: 1;
+    }
+
+    .slide-track:hover {
+      animation-play-state: paused;
+    }
+
+    .slide {
+      width: 200px;
+      height: 250px;
+      margin-right: 10px;
+      flex-shrink: 0;
+    }
+
+    .slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+      display: block;
+    }
+
+    @keyframes scroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(calc(-200px * 5)); }
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      nav a { margin-left: 1rem; font-size: 0.9rem; }
+      
+      .slide {
+        width: 130px;
+        height: 80px;
+        margin-right: 6px;
+      }
+      .slide-track {
+        width: calc(130px * 10);
+        animation: scroll 12s linear infinite;
+      }
+      @keyframes scroll {
+        0% { transform: translateX(0); }
+        100% { transform: translateX(calc(-130px * 5)); }
+      }
+    }
+
+    /* REST OF SITE */
+    .content {
+      padding: 2rem 5%;
+      text-align: center;
+    }
+    li{
+    text-decoration: none;
+}
+ nav{
+    position: relative;
+}
+ul {
+    list-style-type: none;
+}
+
+.dropdown {
+    position: absolute;
+    visibility: hidden;
+    color:white;
+    background-color: blue;
+    padding: 20px 20px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-top: 2px solid blue;
+    transform-origin: top;
+    transform: scaleY(0.5);
+    opacity: 0;
+    transition: all 0.5s linear;
+    margin: 30px 10px;
+}
+
+.nav-item:hover .dropdown {
+    transform: scaleY(1);
+    visibility: visible;
+    opacity: 1;
+}
+.med>img{
+    height: 150px;
+    width: 100px;
+}
+
+.nav-item {
+    width: 200px;
+    display: flex;
+    gap:20px;
+    position: absolute;
+    z-index:10000;
+    margin-left: 500px ;
+    margin-top: 30px;
+}
+
+nav {
+    display: flex;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+     <div class="por">
+        <img src="media/fazi.jpg"></div>
+       <div class="pot"><h1>Fazi Sport HUB </h1></div>
+         <div class="logo">    
+        <nav>
+            <div class="nav-item">
+                <li>league </li>
+                <div class="dropdown">
+                  <a href=""> <li>premier league</li></a> 
+                   <a href=""><li>laliga</li></a> 
+                  <a href=""><li> seria </li></a>  
+                  <a href=""> <li>bundesliga</li></a> 
+                  <a href=""> <li>MLS</li></a> 
+                    <a href=""><li>Saudi pro league</li></a>
+                </div>
+            </div>
+         
+        </nav>
+       </div>
+</header>
+<div class="slider">
+    <div class="slide-track">
+    <div class="slide"><img src="media/bayern_home.jpg"></div>
+    <div class="slide"><img src="media/26-home-replica-jersey_ss5_p-202297107pv-2u-vhblsyky4s58aswwa3m_yqU4TPk.jpg"></div>
+    <div class="slide"><img src="media/51515.webp"></div>
+    <div class="slide"><img src="media/arsenal_custom_25.webp"></div>
+    <div class="slide"><img src="media/Nigeria_Custom_2.jpeg"></div>
+    <div class="slide"><img src="media/chelsea-2012-ucl-football-shirt-1.jpg"></div>
+    <div class="slide"><img src="media/manutd_25_home_custom.jpg"></div>
+    <div class="slide"><img src="media/argentina_2006_front.jpg"></div>
+    <div class="slide"><img src="media/madrid_25_home_custom.avif"></div>
+    <div class="slide"><img src="media/liverpool_home_custom_25.avif"></div>
+    <!--duplicate for loop-->
+    <div class="slide"><img src="media/bayern_home.jpg"></div>
+    <div class="slide"><img src="media/26-home-replica-jersey_ss5_p-202297107pv-2u-vhblsyky4s58aswwa3m_yqU4TPk.jpg"></div>
+    <div class="slide"><img src="media/51515.webp"></div>
+    <div class="slide"><img src="media/arsenal_custom_25.webp"></div>
+    <div class="slide"><img src="media/Nigeria_Custom_2.jpeg"></div>
+    <div class="slide"><img src="media/chelsea-2012-ucl-football-shirt-1.jpg"></div>
+    <div class="slide"><img src="media/manutd_25_home_custom.jpg"></div>
+    <div class="slide"><img src="media/argentina_2006_front.jpg"></div>
+    <div class="slide"><img src="media/madrid_25_home_custom.avif"></div>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- Chelsea -->
+    <div class="card">
+        <h3>Chelsea Jersey</h3>
+        <img src="media/chelsea.png" alt="">
+        <div class="dot"><h2> <a href="chelsea .html"> check kit</a></h2></div>
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              large</option>
+            <option value="Size Xtra Large
+            ">Xtra Large</option>
+        </select>
+
+        <button onclick="orderNow(this, 'Chelsea Jersey')">
+            Order on WhatsApp
+        </button>
+    </div>
+
+    <!-- Man United -->
+    <div class="card">
+        <h3>Man United Jersey</h3>
+        <img src="media/manu.png">
+<h2><a href="manunited.html">check Kit</a></h2>
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'Man United Jersey')">
+            Order on WhatsApp
+        </button>
+
+    </div>
+    <div class="card">
+        <h3>Real madrid jersey</h3>
+        <img src="media/madrid.png">
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'Real madrid jersey')">
+            Order on WhatsApp
+        </button>
+    </div>
+    <div class="card">
+        <h3>liverpool jersey</h3>
+         <img src="media/liverpool.png">
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'liverpool jersey')">
+            Order on WhatsApp
+        </button>
+    </div>
+    <div class="card">
+        <h3>Barcelona jersey</h3>
+         <img src="media/barcelona.png">
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'barcelona jersey')">
+            Order on WhatsApp
+        </button>
+    </div>
+    <div class="card">
+        <h3>Arsenal jersey</h3>
+        <img src="media/arsenal.png">
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'Arsenal jersey')">
+            Order on WhatsApp
+        </button>
+    </div>
+    <div class="card">
+        <h3>Tottenham jersey</h3>
+         <img src="media/tottenham.png">
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'Tottenham jersey')">
+            Order on WhatsApp
+        </button>
+    </div>
+    <div class="card">
+        <h3>Inter Milan jersey</h3>
+        <div class="med"><img src="media/inter.jpg"></div> 
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'inter Milan jersey')">
+            Order on WhatsApp
+        </button> 
+    </div>
+    <div class="card">
+        <h3>Man city jersey</h3>
+<img src="media/mancity.png">
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+
+        <button onclick="orderNow(this, 'Man city jersey')">
+            Order on WhatsApp
+        </button> 
+        </div>
+        <div class="card">
+        <h3>Bayern munich jersey</h3>
+<img src="media/bayern.png">
+        <select class="kitType">
+            <option value="Home Kit">Home Kit</option>
+            <option value="Away Kit">Away Kit</option>
+        </select>
+
+        <select class="size">
+            <option value="Size Small">
+              Small</option>
+            <option value="Size Medium">
+              Medium</option>
+            <option value="Size Large">
+              Large</option>
+            <option value="Size Xtra Large">XtraLarge</option>
+        </select>
+        <button onclick="orderNow(this, 'Bayern munich jersey')">
+            Order on WhatsApp
+        </button> 
+        </div>
+      <div class="rot"><a href="https://chat.whatsapp.com/IeOoAyRkkB91KFRowAoX1U?mode=gi_t">
+ <img src="media/whatsapp.jpg"> <button>Join Group for Updates</button>
+</a></div>  
+    
+
+</div>
+
+<script>
+function orderNow(button, jerseyName) {
+    var card = button.parentElement;
+
+    var kit = card.querySelector(".kitType").value;
+    var size = card.querySelector(".size").value;
+
+    var phoneNumber = "2349050833662";
+
+    var message = "Hello, I want to order " 
+        + jerseyName + " - " + kit + " - " + size;
+
+    var url = "https://wa.me/" + phoneNumber + "?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
